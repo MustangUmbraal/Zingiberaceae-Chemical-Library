@@ -1,0 +1,20 @@
+endpoint_id,model_id,family,role,output_type,unit,direction
+DILI,admet-ai_v2.0.1,A,primary,classification_probability,probability_0_to_1,larger value = stronger predicted DILI signal
+AMES,admet-ai_v2.0.1,A,primary,classification_probability,probability_0_to_1,larger value = stronger predicted mutagenicity signal
+Carcinogens_Lagunin,admet-ai_v2.0.1,A,primary,classification_probability,probability_0_to_1,larger value = stronger predicted carcinogenicity signal
+hERG,admet-ai_v2.0.1,A,primary,classification_probability,probability_0_to_1,larger value = stronger predicted hERG-blocker signal
+LD50_Zhu,admet-ai_v2.0.1,A,primary,regression,log(1/(mol/kg)),larger value = lower predicted lethal molar dose = greater predicted acute-toxicity liability
+Nephrotoxicity,kidneytox_v1_0,B,primary,author_model_class,binary_class_0_or_1,"class=1 = author-model-predicted toxic; class=0 = non-toxic (Fisher-analyzed, not rank-based)"
+NR-AR,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+NR-AR-LBD,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+NR-AhR,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+NR-Aromatase,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+NR-ER,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+NR-ER-LBD,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+NR-PPAR-gamma,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+SR-ARE,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+SR-ATAD5,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+SR-HSE,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+SR-MMP,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+SR-p53,admet-ai_v2.0.1,C,exploratory_assay_signal,classification_probability,probability_0_to_1,larger value = stronger predicted assay activity (not organ toxicity/mechanism)
+hERG,ctoxpred2_herg,D,correlated_sensitivity_model,class1_toxic_probability,probability_0_to_1,larger value = stronger predicted hERG-blocker signal (NOT independent of ADMET-AI hERG; 71.08% connectivity-level training-set nesting per TASK-014)

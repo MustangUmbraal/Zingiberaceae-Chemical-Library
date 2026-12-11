@@ -1,0 +1,1 @@
+The authors release their original data curation, generated predictions and statistical tables, to the extent they hold applicable rights, under the Creative Commons Attribution 4.0 International license (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode. Underlying CC0 material retains its original terms. Attribution: see CITATION.cff and DATA_SOURCES.md.

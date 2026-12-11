@@ -1,0 +1,25 @@
+{
+  "parent_structures": 2625,
+  "constitutional_units": 1724,
+  "primary_units": 1723,
+  "chemotypes": 24,
+  "primary_chemotype_members": 847,
+  "model_inputs": 1725,
+  "prediction_rows": 32775,
+  "primary_tests": 120,
+  "primary_BH_discoveries": 80,
+  "positive_effects": 47,
+  "negative_effects": 33,
+  "nominal_permutation_support": 63,
+  "physicochemical_robust": 52,
+  "overlap_robust": 80,
+  "neighbor_direction_robust": 31,
+  "intersection": 22,
+  "per_endpoint_discoveries": {
+    "DILI": 22,
+    "AMES": 15,
+    "Carcinogens_Lagunin": 11,
+    "hERG": 16,
+    "LD50_Zhu": 16
+  }
+}
